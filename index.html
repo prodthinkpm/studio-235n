@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf0">
+  <meta name="description" content="北回归线上的工作室，开发单手就能玩的休闲游戏。了解《碎星轨道》的双轨战斗、战机改装和无尽航线。">
+  <title>北回归线上的工作室 · 23.5°N Studio</title>
+  <link rel="icon" href="media/studio-512.png">
+  <link rel="stylesheet" href="site.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="star" viewBox="0 0 32 32"><path fill="currentColor" d="M16 0C18 12 20 14 32 16 20 18 18 20 16 32 14 20 12 18 0 16 12 14 14 12 16 0Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+  <header>
+    <div class="bar wrap">
+      <a href="#top" class="brand" aria-label="工作室首页"><img src="media/studio-512.png" width="43" height="43" alt="">23.5°N Studio</a>
+      <nav aria-label="网站导航">
+        <a href="#games">游戏作品</a><a href="#about">关于我们</a>
+        <a class="tap" href="https://www.taptap.cn/developer/592394" target="_blank" rel="noopener noreferrer">TapTap <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <picture>
+        <source media="(max-width: 699px)" srcset="media/coast-mobile.webp">
+        <img src="media/coast.webp" alt="" fetchpriority="high">
+      </picture>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="name">北回归线上的<br>工作室<span class="spark" aria-hidden="true"><svg viewBox="0 0 102 80"><path d="M6 63Q57 60 80 13Q72 63 6 66Z" fill="currentColor"/><use href="#star" x="48" y="-1" width="53" height="53"/></svg></span></h1>
+          <p>我们做单手就能玩的休闲游戏。</p>
+          <a class="button" href="#games">探索游戏 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section id="games" class="wrap games" aria-labelledby="games-title">
+      <h2 id="games-title"><svg aria-hidden="true"><use href="#star"/></svg>游戏作品</h2>
+      <article class="feature">
+        <img class="cover" width="1920" height="1080" src="media/orbit-cover.webp" alt="《碎星轨道》战机沿双轨飞行，保护中央的星核">
+        <div class="description">
+          <div class="game-name">
+            <img src="media/orbit.png" width="68" height="68" alt="">
+            <div><h3>碎星轨道</h3><p>休闲射击<span>·</span>开发中</p></div>
+          </div>
+          <p>金色飞弹迎面而来，先别躲。看准时机切换轨道，把它打回敌阵！</p>
+          <p>留在外轨加快射击，切回内轨修复星核。用战斗赚来的金币改装战机，挑战 300 个关卡，或是飞进无尽航线，看看自己能守住多少波。</p>
+          <button class="gallery-link" id="show-gallery" aria-haspopup="dialog">查看游戏截图 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        </div>
+      </article>
+      <div class="shots" aria-label="游戏实机截图">
+        <a href="media/01-battle.webp" aria-haspopup="dialog"><img src="media/01-battle.webp" loading="lazy" width="780" height="1688" alt="双轨战斗"></a>
+        <a href="media/02-hangar.webp" aria-haspopup="dialog"><img src="media/02-hangar.webp" loading="lazy" width="780" height="1688" alt="战机改装"></a>
+        <a href="media/03-endless.webp" aria-haspopup="dialog"><img src="media/03-endless.webp" loading="lazy" width="780" height="1688" alt="无尽航线"></a>
+        <a href="media/04-home.webp" aria-haspopup="dialog"><img src="media/04-home.webp" loading="lazy" width="780" height="1688" alt="关卡选择"></a>
+      </div>
+    </section>
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap about">
+        <div>
+          <h2 id="about-title"><svg aria-hidden="true"><use href="#star"/></svg>关于我们</h2>
+          <p>我们是北回归线上的工作室。做游戏时，我们常常琢磨，只用一根手指，能给玩家多少种选择？</p>
+          <p>在《碎星轨道》里，同一次点击可以是追击、回防，也可以是反击。我们想把这种看准时机、扭转战局的快乐，装进你手边的几分钟。</p>
+          <a class="community" href="https://www.taptap.cn/developer/592394" target="_blank" rel="noopener noreferrer">前往 TapTap 主页 <svg aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <img loading="lazy" width="245" height="245" src="media/studio-512.png" alt="北回归线上的工作室标志">
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap bar"><span>© 北回归线上的工作室</span><a href="#top">回到顶部 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div></footer>
+  <dialog id="viewer" aria-label="游戏截图">
+    <button class="control close" aria-label="关闭" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    <div class="slide">
+      <img class="full-shot" alt="">
+      <div class="controls">
+        <button class="control prev" aria-label="上一张"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <div class="caption" aria-live="polite"></div>
+        <button class="control next" aria-label="下一张"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,119 @@
+:root {
+  --ink: #091f34;
+  --paper: #fffbf2;
+  --accent: #f65320;
+  font: 16px/1.65 "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  scroll-behavior: smooth;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p { margin: 0 }
+a, button { color: inherit; font: inherit; text-decoration: none; cursor: pointer }
+button { border: none; background: none; padding: 0 }
+img, svg { display: block }
+svg { height: 1.2em; width: 1.2em }
+.symbols { position: absolute; width: 0; height: 0 }
+.wrap { width: min(85%, 1240px); margin-inline: auto }
+.bar, nav, .brand, .button, h2, .game-name, .gallery-link, .community, .controls, footer a, .tap {
+  display: flex; align-items: center;
+}
+.bar { justify-content: space-between; min-height: clamp(70px, 5.7vw, 88px) }
+.brand { font: 800 clamp(20px, 1.64vw, 25px)/1.1 Arial, sans-serif; gap: 12px; letter-spacing: -1px }
+.brand img { border-radius: 12px }
+nav { gap: clamp(24px, 3.2vw, 50px); font-weight: 650; font-size: 15px }
+.tap { gap: 9px; padding: 6px 16px; border: 1.5px solid; border-radius: 24px; font-family: Arial, sans-serif }
+.tap svg { width: 15px }
+nav a, footer a, .gallery-link, .community, .button { transition: color .2s, background .2s, transform .2s }
+a:focus-visible, button:focus-visible { outline: 3px solid #0796d8; outline-offset: 5px }
+.hero { position: relative; isolation: isolate; background: #ffe7bc }
+.hero picture, .hero picture img { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1 }
+.hero picture img { object-fit: cover; object-position: 65% 50% }
+.hero-inner { height: clamp(423px, 44.45vw, 900px); display: flex; align-items: center; padding-bottom: min(4.7vw, 80px) }
+h1 { font-size: clamp(56px, 6.1vw, 114px); line-height: 1.11; font-weight: 900; letter-spacing: -.045em; -webkit-text-stroke: .032em }
+.spark { display: inline-block; vertical-align: baseline; margin-left: .12em; color: var(--accent) }
+.spark svg { width: 1.04em; height: .78em; overflow: visible }
+.hero-copy p { font-size: clamp(16px, 1.4vw, 24px); margin-block: 1.2em 1.55em; font-weight: 500; letter-spacing: .04em }
+.button { background: var(--ink); color: #fff; gap: 22px; width: fit-content; padding: .82em 1.55em; border-radius: 40px; font-weight: 650 }
+.button svg { transform: rotate(90deg) }
+.games { padding-block: clamp(50px, 5.5vw, 92px) clamp(62px, 7vw, 100px) }
+h2 { gap: .36em; font-size: clamp(29px, 2.8vw, 42px); line-height: 1.24; letter-spacing: -.025em; font-weight: 800 }
+h2 svg { color: var(--accent); width: .84em; height: .84em }
+.feature { display: grid; grid-template-columns: 1.52fr 1fr; gap: 5%; align-items: center; margin-block: clamp(26px, 2.7vw, 44px) }
+.cover, .shots img { width: 100%; height: auto }
+.cover { border-radius: 20px }
+.game-name { gap: 16px; margin-bottom: 22px }
+.game-name img { border-radius: 17px }
+h3 { font-size: clamp(25px, 2.1vw, 34px); line-height: 1.3 }
+.game-name p { font-size: 14px; color: #536171; margin-top: 3px }
+.game-name span { margin-inline: 8px }
+.description > p, .about p { margin-bottom: .85em; font-size: clamp(16px, 1.2vw, 18px); line-height: 1.84 }
+.gallery-link, .community { gap: 11px; width: fit-content; font-weight: 700; padding-block: 8px; border-bottom: 2px solid var(--accent) }
+.gallery-link { display: none }
+.has-viewer .gallery-link { display: flex }
+.shots { display: grid; grid-template-columns: repeat(4,1fr); gap: clamp(12px, 2vw, 30px) }
+.shots a { border-radius: 18px; overflow: hidden; cursor: zoom-in }
+.shots img { transition: transform .35s }
+#about, footer { background: #05152b; color: var(--paper) }
+.about { display: flex; align-items: center; justify-content: space-between; padding-block: clamp(50px, 6vw, 108px); gap: 7% }
+.about div { max-width: 640px }
+.about img { width: 25%; height: auto; border-radius: 25% }
+.about h2 { margin-bottom: .82em }
+.about p { color: #e0e6ef }
+.community { margin-top: 24px }
+footer .bar { padding: 22px 0; font-size: 14px; border-top: 1px solid #ffffff36; color: #e0e6ef }
+footer a { gap: 9px }
+footer svg { transform: rotate(-90deg) }
+body:has(dialog[open]) { overflow: hidden }
+dialog { inset: 0; max-width: none; max-height: none; width: 100%; height: 100dvh; padding: 0; border: 0; color: white; background: transparent }
+dialog::backdrop { background: #020f21f5 }
+dialog[open], .control { display: grid; place-items: center }
+.control { width: 44px; height: 44px; background: #ffffff1a; border-radius: 50% }
+.slide { max-width: 92vw; padding-top: 15px }
+.full-shot { border-radius: 16px; height: min(calc(100dvh - 148px), 193vw); width: auto; touch-action: pan-y; margin: auto }
+.controls { margin-top: 14px; justify-content: space-between; min-width: min(280px,88vw); font-weight: 600 }
+.prev svg { transform: rotate(180deg) }
+.close { position: absolute; top: max(env(safe-area-inset-top),12px); right: 16px }
+@media (hover:hover) {
+  nav a:hover, footer a:hover, .community:hover, .gallery-link:hover { color: #ed6232 }
+  .button:hover { background: #193e56; transform: translateY(-3px) }
+  .control:hover { background: #ffffff42 }
+  .shots a:hover img { transform: scale(1.04) }
+}
+@media (max-width: 1000px) {
+  .wrap { width: 89% }
+  .feature { grid-template-columns: 1.2fr 1fr; gap: 4% }
+  .game-name { margin-bottom: 12px }
+  .description > p { line-height: 1.65 }
+}
+@media (min-width: 700px) and (max-width: 880px) {
+  .hero-inner { height: 410px }
+  h1 { font-size: 6.8vw }
+  .feature { grid-template-columns: 1fr; gap: 14px }
+  .cover { margin-bottom: 14px }
+}
+@media (max-width: 699px) {
+  .bar { min-height: 64px }
+  .brand { font-size: 17px; gap: 8px; letter-spacing: -.6px }
+  .brand img { width: 34px; height: 34px; border-radius: 10px }
+  nav { gap: 18px; font-size: 14px }
+  .tap { display: none }
+  .hero-inner { display: block; height: max(494px,133.33vw); padding-top: 10vw }
+  .hero picture img { object-position: 62% bottom }
+  h1 { font-size: 12.3vw }
+  .hero-copy p { font-size: clamp(15px, 3.85vw, 19px); margin-block: 1.05em 1.32em }
+  .button { font-size: 14px; gap: 16px; padding: .7em 1.35em }
+  .feature { display: block }
+  .cover { margin-bottom: 25px; border-radius: 14px }
+  .game-name img { width: 54px; height: 54px; border-radius: 14px }
+  .shots { grid-template-columns: repeat(2, 1fr) }
+  .shots a { border-radius: 12px }
+  .about { position: relative }
+  .about img { width: 60px; position: absolute; top: 36px; right: 0 }
+  .about h2 { margin-bottom: 1.32em }
+  footer .bar { font-size: 12px }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { scroll-behavior: auto }
+  * { transition: none !important }
+}
