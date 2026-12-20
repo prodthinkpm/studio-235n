@@ -1,0 +1,57 @@
+header { border-bottom: 1px solid #091f3426 }
+.back { font-size: .9rem; font-weight: 650 }
+.back:hover, .reading a:hover { color: #a4330e }
+main.wrap { max-width: 1000px; padding-block: clamp(36px, 5vw, 72px) 84px }
+.intro { padding-bottom: clamp(24px, 4vw, 44px); border-bottom: 1px solid #091f3426 }
+.edition { display: flex; align-items: center; gap: 14px; font-weight: 700; letter-spacing: .04em }
+.edition img { border-radius: 12px }
+h1 { margin: 24px 0 14px -.48em; font-size: clamp(1.65rem, 7.4vw, 3.4rem); line-height: 1.23 }
+.intro p { color: #4a5c6c; font-size: .94rem }
+time { margin-left: .5em }
+.reading { display: grid; grid-template-columns: 164px 1fr; gap: 6%; margin-top: 44px }
+nav {
+  position: sticky;
+  top: 36px;
+  align-self: start;
+  display: grid;
+  gap: 0;
+  border-left: 2px solid var(--accent);
+  padding-left: 21px;
+}
+nav a { padding-block: 9px }
+article { min-width: 0; font-size: 1.0625rem; line-height: 1.95; color: #263c50; overflow-wrap: anywhere }
+article a { color: #075b7b; text-decoration: underline; text-underline-offset: .2em; text-decoration-thickness: 1px }
+article p + p { margin-top: .85em }
+strong, h2, h3 { color: var(--ink) }
+.notice { background: #ffecd2; padding: 1.15em 1.4em; border-radius: 14px }
+.notice strong { display: block; margin-bottom: .25em }
+section { scroll-margin-top: 24px; padding-top: 2em }
+section + section { border-top: 1px solid #091f3426; margin-top: 2em }
+h2 { font-size: clamp(1.3rem, 2.3vw, 1.65rem); line-height: 1.5; margin: 0 0 .65em }
+h3 { margin: 1.3em 0 .45em; font-size: 1.1em }
+.mail { font-size: 1.12em; font-weight: 700 }
+@media (max-width: 760px) {
+  .reading { display: block; margin-top: 0 }
+  nav {
+    position: static;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 10px 0;
+    border: 0;
+    border-bottom: 1px solid #091f3426;
+    margin-bottom: 23px;
+  }
+  article { font-size: 1rem; line-height: 1.85 }
+  .notice { padding: 1em }
+  .edition img { width: 40px; height: 40px; border-radius: 10px }
+}
+@media (max-width: 360px) {
+  .back { font-size: .8rem }
+  h1 { font-size: 7.4vw }
+}
+@media print {
+  header, footer, nav { display: none }
+  main.wrap { width: 100%; padding: 0 }
+  .reading { display: block; margin-top: 16px }
+  article { font-size: 11pt }
+  h2, h3 { break-after: avoid }
+}

@@ -7,7 +7,7 @@
   <meta name="description" content="北回归线上的工作室，开发单手就能玩的休闲游戏。了解《碎星轨道》的双轨战斗、战机改装和无尽航线。">
   <title>北回归线上的工作室 · 23.5°N Studio</title>
   <link rel="icon" href="media/studio-512.png">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=2">
   <script src="gallery.js" defer></script>
 </head>
 <body id="top">
@@ -50,7 +50,10 @@
           </div>
           <p>金色飞弹迎面而来，先别躲。看准时机切换轨道，把它打回敌阵！</p>
           <p>留在外轨加快射击，切回内轨修复星核。用战斗赚来的金币改装战机，挑战 300 个关卡，或是飞进无尽航线，看看自己能守住多少波。</p>
-          <button class="gallery-link" id="show-gallery" aria-haspopup="dialog">查看游戏截图 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          <div class="game-links">
+            <button class="gallery-link" id="show-gallery" aria-haspopup="dialog">查看游戏截图 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <a href="privacy.html" aria-label="查看《碎星轨道》隐私政策">隐私政策</a>
+          </div>
         </div>
       </article>
       <div class="shots" aria-label="游戏实机截图">
@@ -72,7 +75,13 @@
       </div>
     </section>
   </main>
-  <footer><div class="wrap bar"><span>© 北回归线上的工作室</span><a href="#top">回到顶部 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div></footer>
+  <footer>
+    <div class="wrap bar">
+      <span>© 北回归线上的工作室</span>
+      <a href="privacy.html">《碎星轨道》隐私政策</a>
+      <a href="#top">回到顶部 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
   <dialog id="viewer" aria-label="游戏截图">
     <button class="control close" aria-label="关闭" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
     <div class="slide">
