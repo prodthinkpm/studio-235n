@@ -25,6 +25,9 @@ article p + p { margin-top: .85em }
 strong, h2, h3 { color: var(--ink) }
 .notice { background: #ffecd2; padding: 1.15em 1.4em; border-radius: 14px }
 .notice strong { display: block; margin-bottom: .25em }
+details { margin-top: 1.2em; padding: .65em 1em; background: #f3f0e7; border-radius: 10px }
+summary { cursor: pointer; color: var(--ink); font-weight: 650 }
+details p { margin-top: .6em; font-size: .96em }
 section { scroll-margin-top: 24px; padding-top: 2em }
 section + section { border-top: 1px solid #091f3426; margin-top: 2em }
 h2 { font-size: clamp(1.3rem, 2.3vw, 1.65rem); line-height: 1.5; margin: 0 0 .65em }
