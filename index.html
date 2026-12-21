@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fffaf0">
-  <meta name="description" content="北回归线上的工作室，开发单手就能玩的休闲游戏。了解《碎星轨道》的双轨战斗、战机改装和无尽航线。">
+  <meta name="description" content="北回归线上的工作室，开发单手就能玩的游戏。探索《风轮工坊》的连拨冲刺和《碎星轨道》的双轨战斗，查看玩法与实机截图。">
   <title>北回归线上的工作室 · 23.5°N Studio</title>
   <link rel="icon" href="media/studio-512.png">
-  <link rel="stylesheet" href="site.css?v=2">
-  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=3">
+  <script src="gallery.js?v=3" defer></script>
 </head>
 <body id="top">
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -40,23 +40,46 @@
       </div>
     </section>
     <section id="games" class="wrap games" aria-labelledby="games-title">
-      <h2 id="games-title"><svg aria-hidden="true"><use href="#star"/></svg>游戏作品</h2>
-      <article class="feature">
+      <div class="games-heading">
+        <h2 id="games-title"><svg aria-hidden="true"><use href="#star"/></svg>游戏作品</h2>
+        <nav aria-label="跳到游戏介绍"><a href="#windmill">风轮工坊</a><a href="#orbit">碎星轨道</a></nav>
+      </div>
+      <article class="feature" id="windmill" aria-labelledby="windmill-title">
+        <img class="cover" width="1920" height="1080" src="media/windmill-cover.webp" alt="《风轮工坊》金色风轮飞速旋转，点亮沿途的金币门">
+        <div class="description">
+          <div class="game-name">
+            <img src="media/windmill-icon.webp" width="68" height="68" alt="">
+            <div><h3 id="windmill-title">风轮工坊</h3><p>街机<span>·</span>Tap 小游戏<span>·</span>敬请期待</p></div>
+          </div>
+          <p>趁风轮还没慢下来，再拨一下！每分钟 1,500 转燃起火焰，冲上 3,000 转就能点亮闪电。</p>
+          <p>叶片每过一道门，就赚一笔金币。加装叶片，建起 12 道金币门，再从 12 款涂装里挑出你最爱的旋转特效。</p>
+          <div class="game-links">
+            <button class="gallery-link" data-gallery="windmill-shots" aria-label="查看《风轮工坊》游戏截图" aria-haspopup="dialog">查看游戏截图 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </article>
+      <div class="shots" id="windmill-shots" role="group" aria-label="《风轮工坊》实机截图">
+        <a href="media/windmill-01-workshop.webp" aria-haspopup="dialog"><img src="media/windmill-01-workshop.webp" loading="lazy" width="780" height="1688" alt="风轮与金币门"></a>
+        <a href="media/windmill-02-fire.webp" aria-haspopup="dialog"><img src="media/windmill-02-fire.webp" loading="lazy" width="780" height="1688" alt="火焰冲刺"></a>
+        <a href="media/windmill-03-storm.webp" aria-haspopup="dialog"><img src="media/windmill-03-storm.webp" loading="lazy" width="780" height="1688" alt="高速闪电"></a>
+        <a href="media/windmill-04-skins.webp" aria-haspopup="dialog"><img src="media/windmill-04-skins.webp" loading="lazy" width="780" height="1688" alt="涂装收藏"></a>
+      </div>
+      <article class="feature" id="orbit" aria-labelledby="orbit-title">
         <img class="cover" width="1920" height="1080" src="media/orbit-cover.webp" alt="《碎星轨道》战机沿双轨飞行，保护中央的星核">
         <div class="description">
           <div class="game-name">
             <img src="media/orbit.png" width="68" height="68" alt="">
-            <div><h3>碎星轨道</h3><p>休闲射击<span>·</span>开发中</p></div>
+            <div><h3 id="orbit-title">碎星轨道</h3><p>休闲射击<span>·</span>开发中</p></div>
           </div>
           <p>金色飞弹迎面而来，先别躲。看准时机切换轨道，把它打回敌阵！</p>
           <p>留在外轨加快射击，切回内轨修复星核。用战斗赚来的金币改装战机，挑战 300 个关卡，或是飞进无尽航线，看看自己能守住多少波。</p>
           <div class="game-links">
-            <button class="gallery-link" id="show-gallery" aria-haspopup="dialog">查看游戏截图 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button class="gallery-link" id="show-gallery" data-gallery="orbit-shots" aria-label="查看《碎星轨道》游戏截图" aria-haspopup="dialog">查看游戏截图 <svg aria-hidden="true"><use href="#arrow"/></svg></button>
             <a href="privacy.html" aria-label="查看《碎星轨道》隐私政策">隐私政策</a>
           </div>
         </div>
       </article>
-      <div class="shots" aria-label="游戏实机截图">
+      <div class="shots" id="orbit-shots" role="group" aria-label="《碎星轨道》实机截图">
         <a href="media/01-battle.webp" aria-haspopup="dialog"><img src="media/01-battle.webp" loading="lazy" width="780" height="1688" alt="双轨战斗"></a>
         <a href="media/02-hangar.webp" aria-haspopup="dialog"><img src="media/02-hangar.webp" loading="lazy" width="780" height="1688" alt="战机改装"></a>
         <a href="media/03-endless.webp" aria-haspopup="dialog"><img src="media/03-endless.webp" loading="lazy" width="780" height="1688" alt="无尽航线"></a>
@@ -68,7 +91,7 @@
         <div>
           <h2 id="about-title"><svg aria-hidden="true"><use href="#star"/></svg>关于我们</h2>
           <p>我们是北回归线上的工作室。做游戏时，我们常常琢磨，只用一根手指，能给玩家多少种选择？</p>
-          <p>在《碎星轨道》里，同一次点击可以是追击、回防，也可以是反击。我们想把这种看准时机、扭转战局的快乐，装进你手边的几分钟。</p>
+          <p>在《风轮工坊》里，你可以顺着惯性再拨一下，冲击转速纪录。在《碎星轨道》里，一次点击就能从回防转为反击。我们想把这种抓准时机的快乐，装进你手边的几分钟。</p>
           <a class="community" href="https://www.taptap.cn/developer/592394" target="_blank" rel="noopener noreferrer">前往 TapTap 主页 <svg aria-hidden="true"><use href="#external"/></svg></a>
         </div>
         <img loading="lazy" width="245" height="245" src="media/studio-512.png" alt="北回归线上的工作室标志">

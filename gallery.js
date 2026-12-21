@@ -1,7 +1,7 @@
 (() => {
   const viewer = document.querySelector('#viewer');
   if (!viewer.showModal) return;
-  const links = Array.from(document.querySelectorAll('.shots a'));
+  let links = [];
   const frame = viewer.querySelector('.full-shot');
   const caption = viewer.querySelector('.caption');
   let current = 0;
@@ -16,14 +16,22 @@
     if (!viewer.open) viewer.showModal();
   }
 
-  links.forEach((link, index) => {
-    link.addEventListener('click', event => {
-      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
+  document.querySelectorAll('[data-gallery]').forEach(button => {
+    const shots = document.getElementById(button.dataset.gallery).querySelectorAll('a');
+    function openGallery(index) {
+      links = shots;
+      start = null;
       show(index);
+    }
+    button.addEventListener('click', () => openGallery(0));
+    shots.forEach((link, index) => {
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        openGallery(index);
+      });
     });
   });
-  document.querySelector('#show-gallery').addEventListener('click', () => show(0));
   viewer.querySelector('.prev').addEventListener('click', () => show(current - 1));
   viewer.querySelector('.next').addEventListener('click', () => show(current + 1));
   viewer.querySelector('.close').addEventListener('click', () => viewer.close());
