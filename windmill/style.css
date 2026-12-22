@@ -1,0 +1,104 @@
+html {
+  -ms-touch-action: none;
+}
+
+body, canvas, div {
+  display: block;
+  outline: none;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+
+  user-select: none;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  -khtml-user-select: none;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+/* Remove spin of input type number */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+}
+
+body {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  margin: 0;
+
+  cursor: default;
+  color: #888;
+  background-color: #333;
+
+  text-align: center;
+  font-family: Helvetica, Verdana, Arial, sans-serif;
+
+  display: flex;
+  flex-direction: column;
+}
+
+canvas {
+  background-color: rgba(0, 0, 0, 0);
+}
+
+#GameDiv, #Cocos3dGameContainer, #GameCanvas {
+  width: 100%;
+  height: 100%;
+}
+
+:root {
+  --safe-top: env(safe-area-inset-top);
+  --safe-right: env(safe-area-inset-right);
+  --safe-bottom: env(safe-area-inset-bottom);
+  --safe-left: env(safe-area-inset-left);
+}
+
+/* The surrounding web page only. All components inside GameDiv belong to Creator. */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(ellipse at center, #d8f1d4, #a9d9c2 50%, #7dbda9);
+}
+body:before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(#1b65563d 1px, transparent 1.2px) 0 0 / 17px 17px,
+    repeating-radial-gradient(circle at 50% 46%, #e8ffcb36 0px, transparent 2px, transparent 136px);
+  mask-image: linear-gradient(140deg, #fff, #ffffff85, #fff);
+}
+#GameDiv {
+  position: relative;
+  overflow: hidden;
+  background: #fffdf0;
+  touch-action: none;
+}
+#GameCanvas {
+  cursor: grab;
+}
+#GameCanvas:active {
+  cursor: grabbing;
+}
+@media (min-aspect-ratio: 3/4) {
+  #GameDiv {
+    border-radius: 26px;
+    box-shadow:
+      0 24px 50px #073e3844,
+      0 5px 0 3px #163b38,
+      0 0 0 3px #163b38;
+  }
+}
